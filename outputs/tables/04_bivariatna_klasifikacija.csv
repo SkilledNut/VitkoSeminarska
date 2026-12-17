@@ -1,0 +1,31 @@
+spremenljivka,tip,test,rezultat,p,mera učinka,učinek,pot po drevesu,p (Holm),značilno (Holm)
+failures,numeric,Mann–Whitney U test,"U = 15132, p < 0,001, r = −0,24",1.9878042042785527e-07,rang-biserialna r,-0.24138638228055775,normalna porazdelitev v obeh skupinah? → NE > → Mann–Whitney U test,5.963412612835658e-06,DA
+absences,numeric,Mann–Whitney U test,"U = 15802, p < 0,001, r = −0,30",1.8854413049809253e-05,rang-biserialna r,-0.29626743232157504,normalna porazdelitev v obeh skupinah? → NE > → Mann–Whitney U test,0.0005467779784444684,DA
+goout,numeric,Mann–Whitney U test,"U = 15441, p < 0,001, r = −0,27",7.719343600309668e-05,rang-biserialna r,-0.2666940114848235,normalna porazdelitev v obeh skupinah? → NE > → Mann–Whitney U test,0.002161416208086707,DA
+schoolsup,nominal,χ² test neodvisnosti,"χ²(1) = 10,10, p = 0,001, V = 0,17",0.0014819476037586413,Cramér V,0.1682079461570218,pričakovane frekvence v vseh celicah ≥ 5? → DA > → χ² test neodvisnosti,0.040012585301483314,DA
+age,numeric,Mann–Whitney U test,"U = 14422, p = 0,007, r = −0,18",0.0071718962323612445,rang-biserialna r,-0.18305988515176375,normalna porazdelitev v obeh skupinah? → NE > → Mann–Whitney U test,0.18646930204139237,nominalno
+Dalc,numeric,Mann–Whitney U test,"U = 13568, p = 0,045, r = −0,11",0.045288157416641835,rang-biserialna r,-0.1130024610336342,normalna porazdelitev v obeh skupinah? → NE > → Mann–Whitney U test,1.0,nominalno
+higher,nominal,Fisherjev eksaktni test,"OR = 3,04, p = 0,055",0.055462265597859314,OR,3.0352941176470587,pričakovane frekvence v vseh celicah ≥ 5? → NE > → Fisherjev eksaktni test,1.0,ne
+Fedu,numeric,Mann–Whitney U test,"U = 10770, p = 0,085, r = 0,12",0.08529021896636145,rang-biserialna r,0.11648892534864641,normalna porazdelitev v obeh skupinah? → NE > → Mann–Whitney U test,1.0,ne
+guardian,nominal,χ² test neodvisnosti,"χ²(2) = 4,25, p = 0,119, V = 0,11",0.11933142347934667,Cramér V,0.10913077975980903,pričakovane frekvence v vseh celicah ≥ 5? → DA > → χ² test neodvisnosti,1.0,ne
+Walc,numeric,Mann–Whitney U test,"U = 13450, p = 0,125, r = −0,10",0.1251893079598952,rang-biserialna r,-0.10332239540607047,normalna porazdelitev v obeh skupinah? → NE > → Mann–Whitney U test,1.0,ne
+famsup,nominal,χ² test neodvisnosti,"χ²(1) = 1,91, p = 0,167, V = 0,07",0.16684776755335687,Cramér V,0.07316456467235324,pričakovane frekvence v vseh celicah ≥ 5? → DA > → χ² test neodvisnosti,1.0,ne
+studytime,numeric,Mann–Whitney U test,"U = 11169, p = 0,193, r = 0,08",0.19316463565870623,rang-biserialna r,0.08375717801476623,normalna porazdelitev v obeh skupinah? → NE > → Mann–Whitney U test,1.0,ne
+Medu,numeric,Mann–Whitney U test,"U = 11176, p = 0,216, r = 0,08",0.216056818611017,rang-biserialna r,0.08318293683347011,normalna porazdelitev v obeh skupinah? → NE > → Mann–Whitney U test,1.0,ne
+health,numeric,Mann–Whitney U test,"U = 13192, p = 0,223, r = −0,08",0.22289719064076086,rang-biserialna r,-0.08219852337981948,normalna porazdelitev v obeh skupinah? → NE > → Mann–Whitney U test,1.0,ne
+sex,nominal,χ² test neodvisnosti,"χ²(1) = 1,10, p = 0,295, V = 0,06",0.294913023433359,Cramér V,0.055434528465189134,pričakovane frekvence v vseh celicah ≥ 5? → DA > → χ² test neodvisnosti,1.0,ne
+famrel,numeric,Mann–Whitney U test,"U = 11400, p = 0,316, r = 0,06",0.31577031428727254,rang-biserialna r,0.06480721903199349,normalna porazdelitev v obeh skupinah? → NE > → Mann–Whitney U test,1.0,ne
+internet,nominal,χ² test neodvisnosti,"χ²(1) = 1,00, p = 0,317, V = 0,05",0.31653698975703604,Cramér V,0.05301027489569962,pričakovane frekvence v vseh celicah ≥ 5? → DA > → χ² test neodvisnosti,1.0,ne
+freetime,numeric,Mann–Whitney U test,"U = 12956, p = 0,347, r = −0,06",0.3470836370656516,rang-biserialna r,-0.06287940935192782,normalna porazdelitev v obeh skupinah? → NE > → Mann–Whitney U test,1.0,ne
+Mjob,nominal,χ² test neodvisnosti,"χ²(4) = 4,45, p = 0,349, V = 0,11",0.3487185935214072,Cramér V,0.11162571412308804,pričakovane frekvence v vseh celicah ≥ 5? → DA > → χ² test neodvisnosti,1.0,ne
+address,nominal,χ² test neodvisnosti,"χ²(1) = 0,72, p = 0,396, V = 0,04",0.39588073317664285,Cramér V,0.044933898108370764,pričakovane frekvence v vseh celicah ≥ 5? → DA > → χ² test neodvisnosti,1.0,ne
+romantic,nominal,χ² test neodvisnosti,"χ²(1) = 0,67, p = 0,413, V = 0,04",0.4132604718415349,Cramér V,0.043302115941933304,pričakovane frekvence v vseh celicah ≥ 5? → DA > → χ² test neodvisnosti,1.0,ne
+school,nominal,χ² test neodvisnosti,"χ²(1) = 0,67, p = 0,414, V = 0,04",0.4136743699962032,Cramér V,0.043263758538109695,pričakovane frekvence v vseh celicah ≥ 5? → DA > → χ² test neodvisnosti,1.0,ne
+nursery,nominal,χ² test neodvisnosti,"χ²(1) = 0,48, p = 0,486, V = 0,04",0.4862183623104003,Cramér V,0.03685401521626614,pričakovane frekvence v vseh celicah ≥ 5? → DA > → χ² test neodvisnosti,1.0,ne
+activities,nominal,χ² test neodvisnosti,"χ²(1) = 0,33, p = 0,564, V = 0,03",0.563528115915868,Cramér V,0.030570311102050416,pričakovane frekvence v vseh celicah ≥ 5? → DA > → χ² test neodvisnosti,1.0,ne
+Fjob,nominal,"χ² test (opozorilo: nizke frekvence, tabela večja od 2×2)","χ²(4) = 2,84, p = 0,586, V = 0,09",0.5857362757356065,Cramér V,0.08911968896252227,"pričakovane frekvence v vseh celicah ≥ 5? → NE > → χ² test (opozorilo: nizke frekvence, tabela večja od 2×2)",1.0,ne
+Pstatus,nominal,χ² test neodvisnosti,"χ²(1) = 0,17, p = 0,684, V = 0,02",0.6836579854908846,Cramér V,0.02156594799408772,pričakovane frekvence v vseh celicah ≥ 5? → DA > → χ² test neodvisnosti,1.0,ne
+paid,nominal,χ² test neodvisnosti,"χ²(1) = 0,15, p = 0,702, V = 0,02",0.7015660864152635,Cramér V,0.020281479557734346,pričakovane frekvence v vseh celicah ≥ 5? → DA > → χ² test neodvisnosti,1.0,ne
+reason,nominal,χ² test neodvisnosti,"χ²(3) = 1,39, p = 0,707, V = 0,06",0.7070832243837335,Cramér V,0.062474578821115005,pričakovane frekvence v vseh celicah ≥ 5? → DA > → χ² test neodvisnosti,1.0,ne
+traveltime,numeric,Mann–Whitney U test,"U = 12454, p = 0,711, r = −0,02",0.7108759067520856,rang-biserialna r,-0.021616078753076362,normalna porazdelitev v obeh skupinah? → NE > → Mann–Whitney U test,1.0,ne
+famsize,nominal,χ² test neodvisnosti,"χ²(1) = 0,02, p = 0,879, V = 0,01",0.8794445923966205,Cramér V,0.008027403939169358,pričakovane frekvence v vseh celicah ≥ 5? → DA > → χ² test neodvisnosti,1.0,ne

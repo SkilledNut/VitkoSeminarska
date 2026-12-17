@@ -1,0 +1,35 @@
+spremenljivka,opis,tip,normalna,Shapiro p,asimetrija,povzetek,oblika,min–max,n manjkajočih
+school,Šola (GP / MS),nominal,–,,,"GP: 315 (88,2 %); MS: 42 (11,8 %)",n (%),2 kategorij,0
+sex,Spol (F / M),nominal,–,,,"F: 185 (51,8 %); M: 172 (48,2 %)",n (%),2 kategorij,0
+age,Starost (15–22),numeric,NE,5.701657049660241e-14,0.5425558274983718,"17,00 (16,00–18,00)",mediana (Q1–Q3),15–22,0
+address,Tip bivališča (U urbano / R podeželje),nominal,–,,,"U: 279 (78,2 %); R: 78 (21,8 %)",n (%),2 kategorij,0
+famsize,Velikost družine (LE3 ≤3 / GT3 >3),nominal,–,,,"GT3: 250 (70,0 %); LE3: 107 (30,0 %)",n (%),2 kategorij,0
+Pstatus,Skupno bivanje staršev (T / A),nominal,–,,,"T: 318 (89,1 %); A: 39 (10,9 %)",n (%),2 kategorij,0
+Medu,"Izobrazba matere (0–4, ordinalna)",numeric,NE,1.2186485516279699e-17,-0.38794181305217124,"3,00 (2,00–4,00)",mediana (Q1–Q3),0–4,0
+Fedu,"Izobrazba očeta (0–4, ordinalna)",numeric,NE,2.8826119191522476e-16,-0.07269070477741646,"3,00 (2,00–3,00)",mediana (Q1–Q3),0–4,0
+Mjob,Poklic matere,nominal,–,,,"other: 127 (35,6 %); services: 94 (26,3 %); teacher: 54 (15,1 %); at_home: 50 (14,0 %); health: 32 (9,0 %)",n (%),5 kategorij,0
+Fjob,Poklic očeta,nominal,–,,,"other: 196 (54,9 %); services: 100 (28,0 %); teacher: 26 (7,3 %); health: 18 (5,0 %); at_home: 17 (4,8 %)",n (%),5 kategorij,0
+reason,Razlog za izbiro šole,nominal,–,,,"course: 126 (35,3 %); reputation: 99 (27,7 %); home: 97 (27,2 %); other: 35 (9,8 %)",n (%),4 kategorij,0
+guardian,Skrbnik,nominal,–,,,"mother: 248 (69,5 %); father: 82 (23,0 %); other: 27 (7,6 %)",n (%),3 kategorij,0
+traveltime,"Čas poti v šolo (1 <15 min … 4 >1 h, ordinalna)",numeric,NE,1.903544793000763e-26,1.6592689709866886,"1,00 (1,00–2,00)",mediana (Q1–Q3),1–4,0
+studytime,"Tedenski čas učenja (1 <2 h, 2: 2–5 h, 3: 5–10 h, 4 >10 h, ordinalna)",numeric,NE,6.006723594772494e-19,0.6250092238050788,"2,00 (1,00–2,00)",mediana (Q1–Q3),1–4,0
+failures,Št. prejšnjih padcev (0–3),numeric,NE,2.035383638830065e-31,2.736538995648194,"0,00 (0,00–0,00)",mediana (Q1–Q3),0–3,0
+schoolsup,Dodatna šolska podpora (yes/no),nominal,–,,,"no: 307 (86,0 %); yes: 50 (14,0 %)",n (%),2 kategorij,0
+famsup,Podpora družine pri učenju (yes/no),nominal,–,,,"yes: 219 (61,3 %); no: 138 (38,7 %)",n (%),2 kategorij,0
+paid,Plačane inštrukcije iz matematike (yes/no),nominal,–,,,"no: 184 (51,5 %); yes: 173 (48,5 %)",n (%),2 kategorij,0
+activities,Obšolske dejavnosti (yes/no),nominal,–,,,"yes: 180 (50,4 %); no: 177 (49,6 %)",n (%),2 kategorij,0
+nursery,Obiskoval vrtec (yes/no),nominal,–,,,"yes: 286 (80,1 %); no: 71 (19,9 %)",n (%),2 kategorij,0
+higher,Želi nadaljevati v visokošolsko izobraževanje (yes/no),nominal,–,,,"yes: 343 (96,1 %); no: 14 (3,9 %)",n (%),2 kategorij,0
+internet,Internet doma (yes/no),nominal,–,,,"yes: 299 (83,8 %); no: 58 (16,2 %)",n (%),2 kategorij,0
+romantic,V partnerskem odnosu (yes/no),nominal,–,,,"no: 245 (68,6 %); yes: 112 (31,4 %)",n (%),2 kategorij,0
+famrel,Kakovost družinskih odnosov (1–5),numeric,NE,2.9249661572580973e-19,-0.9570765193507657,"4,00 (4,00–5,00)",mediana (Q1–Q3),1–5,0
+freetime,Prosti čas po pouku (1–5),numeric,NE,6.358467665353694e-14,-0.165077055338352,"3,00 (3,00–4,00)",mediana (Q1–Q3),1–5,0
+goout,Druženje s prijatelji (1–5),numeric,NE,7.402900396222272e-14,0.143234812051016,"3,00 (2,00–4,00)",mediana (Q1–Q3),1–5,0
+Dalc,Alkohol med tednom (1–5),numeric,NE,6.0620022027171875e-28,2.137247353346379,"1,00 (1,00–2,00)",mediana (Q1–Q3),1–5,0
+Walc,Alkohol ob koncih tedna (1–5),numeric,NE,7.790273478711885e-18,0.5506748949225796,"2,00 (1,00–3,00)",mediana (Q1–Q3),1–5,0
+health,Zdravstveno stanje (1–5),numeric,NE,3.036541596839461e-18,-0.49812028634944866,"4,00 (3,00–5,00)",mediana (Q1–Q3),1–5,0
+absences,Št. izostankov od pouka (0–93),numeric,NE,2.0880319589413225e-25,3.5938364896489223,"4,00 (2,00–8,00)",mediana (Q1–Q3),0–75,0
+G1,Ocena 1. obdobja (0–20) – IZKLJUČENA iz modelov,numeric,NE,5.1363794834603445e-05,0.16429477951919189,"11,00 (9,00–14,00)",mediana (Q1–Q3),3–19,0
+G2,Ocena 2. obdobja (0–20) – IZKLJUČENA iz modelov,numeric,NE,6.505736479382088e-05,0.19083223667164648,"11,00 (9,00–14,00)",mediana (Q1–Q3),5–19,0
+G3,Končna ocena (0–20) – CILJ (regresija),numeric,NE,0.00010897537028625,0.20837568188110442,"11,00 (9,00–14,00)",mediana (Q1–Q3),4–20,0
+pass,"G3 ≥ 10 (1 = opravil, 0 = ni opravil) – CILJ (klasifikacija)",nominal,–,,,"1: 265 (74,2 %); 0: 92 (25,8 %)",n (%),2 kategorij,0

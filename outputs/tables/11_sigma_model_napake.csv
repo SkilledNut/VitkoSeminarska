@@ -1,0 +1,4 @@
+Model,napačne klasifikacije,DPMO (kakovost modela),Sigma modela
+Logistična (reg.),29,402778,1.75
+SVM (RBF),22,305556,2.01
+k-NN,26,361111,1.86

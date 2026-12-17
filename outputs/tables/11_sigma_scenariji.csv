@@ -1,0 +1,11 @@
+Primer,Model,Scenarij,DPMO PREJ,Sigma PREJ,DPMO POTEM,Sigma POTEM,Δσ,McNemar p
+regresija,Ridge (linearna),S1 učni čas +1,166667,2.47,138889,2.59,0.12,0.5
+klasifikacija,Logistična (reg.),S1 učni čas +1,527778,1.43,527778,1.43,0.0,1.0
+regresija,Ridge (linearna),S2 izostanki −50 %,166667,2.47,138889,2.59,0.12,0.5
+klasifikacija,Logistična (reg.),S2 izostanki −50 %,527778,1.43,458333,1.6,0.17,0.0625
+regresija,Ridge (linearna),S3 druženje −1,166667,2.47,138889,2.59,0.12,0.5
+klasifikacija,Logistična (reg.),S3 druženje −1,527778,1.43,416667,1.71,0.28,0.0078
+regresija,Ridge (linearna),S4 alkohol −1,166667,2.47,166667,2.47,0.0,1.0
+klasifikacija,Logistična (reg.),S4 alkohol −1,527778,1.43,527778,1.43,0.0,1.0
+regresija,Ridge (linearna),S5 kombinacija S1–S4,166667,2.47,97222,2.8,0.33,0.0625
+klasifikacija,Logistična (reg.),S5 kombinacija S1–S4,527778,1.43,361111,1.86,0.43,0.0005

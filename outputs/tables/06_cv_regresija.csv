@@ -1,0 +1,7 @@
+Model,Tip,Parametri,R2,RMSE,MAE,MAPE,AIC / BIC,Komentar,Izbor
+SVR (RBF),jedrni,"C=10, epsilon=1, gamma=0.03","0,188 ± 0,154","2,774 ± 0,330","2,267 ± 0,295","21,923 ± 2,927",n/a,rang 1/6 po RMSE; učna RMSE 2.145 vs CV 2.774 (razlika 0.629),✔ top 3
+Gradient boosting,ansambel (boosting),"learning_rate=0.1, max_depth=1, n_estimators=200","0,165 ± 0,154","2,808 ± 0,280","2,297 ± 0,287","22,238 ± 2,260",n/a,rang 2/6 po RMSE; učna RMSE 2.455 vs CV 2.808 (razlika 0.353),✔ top 3
+Ridge (linearna),linearni,alpha=10,"0,167 ± 0,151","2,810 ± 0,319","2,287 ± 0,298","22,053 ± 2,704",1396.4 / 1476.8,rang 3/6 po RMSE; učna RMSE 2.609 vs CV 2.810 (razlika 0.201),✔ top 3
+Random forest,ansambel (bagging),"max_depth=None, max_features=0.33, min_samples_leaf=3","0,159 ± 0,098","2,838 ± 0,327","2,329 ± 0,299","22,640 ± 2,602",n/a,rang 4/6 po RMSE; učna RMSE 1.933 vs CV 2.838 (razlika 0.905),
+k-NN,na primerih,"n_neighbors=15, weights=distance","0,121 ± 0,128","2,901 ± 0,376","2,369 ± 0,310","23,153 ± 2,880",n/a,rang 5/6 po RMSE; učna RMSE 0.000 vs CV 2.901 (razlika 2.901),
+Odločitveno drevo,drevo,"max_depth=7, min_samples_leaf=20","-0,010 ± 0,204","3,100 ± 0,464","2,491 ± 0,363","24,126 ± 3,277",n/a,rang 6/6 po RMSE; učna RMSE 2.662 vs CV 3.100 (razlika 0.438),

@@ -1,0 +1,4 @@
+Model,Napaka,Napake PREJ,DPMO PREJ,Sigma PREJ,Napake POTEM,DPMO POTEM,Sigma POTEM,Izboljšava (Δσ),Δ DPMO [95 % IZ],McNemar p
+SVR (RBF),napovedan G3 < 10,12,166667,2.47,7,97222,2.8,0.33,-69444 [-138889; -13889],0.0625
+Gradient boosting,napovedan G3 < 10,13,180556,2.41,6,83333,2.88,0.47,-97222 [-166667; -27778],0.0156
+Ridge (linearna),napovedan G3 < 10,12,166667,2.47,7,97222,2.8,0.33,-69444 [-138889; -13889],0.0625

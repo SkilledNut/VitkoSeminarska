@@ -1,0 +1,35 @@
+spremenljivka,opis / pomen,tip,vloga
+school,Šola (GP / MS),nominalna,napovednik
+sex,Spol (F / M),nominalna,napovednik
+age,Starost (15–22),numerična/ordinalna,napovednik
+address,Tip bivališča (U urbano / R podeželje),nominalna,napovednik
+famsize,Velikost družine (LE3 ≤3 / GT3 >3),nominalna,napovednik
+Pstatus,Skupno bivanje staršev (T / A),nominalna,napovednik
+Medu,"Izobrazba matere (0–4, ordinalna)",numerična/ordinalna,napovednik
+Fedu,"Izobrazba očeta (0–4, ordinalna)",numerična/ordinalna,napovednik
+Mjob,Poklic matere,nominalna,napovednik
+Fjob,Poklic očeta,nominalna,napovednik
+reason,Razlog za izbiro šole,nominalna,napovednik
+guardian,Skrbnik,nominalna,napovednik
+traveltime,"Čas poti v šolo (1 <15 min … 4 >1 h, ordinalna)",numerična/ordinalna,napovednik
+studytime,"Tedenski čas učenja (1 <2 h, 2: 2–5 h, 3: 5–10 h, 4 >10 h, ordinalna)",numerična/ordinalna,napovednik
+failures,Št. prejšnjih padcev (0–3),numerična/ordinalna,napovednik
+schoolsup,Dodatna šolska podpora (yes/no),nominalna,napovednik
+famsup,Podpora družine pri učenju (yes/no),nominalna,napovednik
+paid,Plačane inštrukcije iz matematike (yes/no),nominalna,napovednik
+activities,Obšolske dejavnosti (yes/no),nominalna,napovednik
+nursery,Obiskoval vrtec (yes/no),nominalna,napovednik
+higher,Želi nadaljevati v visokošolsko izobraževanje (yes/no),nominalna,napovednik
+internet,Internet doma (yes/no),nominalna,napovednik
+romantic,V partnerskem odnosu (yes/no),nominalna,napovednik
+famrel,Kakovost družinskih odnosov (1–5),numerična/ordinalna,napovednik
+freetime,Prosti čas po pouku (1–5),numerična/ordinalna,napovednik
+goout,Druženje s prijatelji (1–5),numerična/ordinalna,napovednik
+Dalc,Alkohol med tednom (1–5),numerična/ordinalna,napovednik
+Walc,Alkohol ob koncih tedna (1–5),numerična/ordinalna,napovednik
+health,Zdravstveno stanje (1–5),numerična/ordinalna,napovednik
+absences,Št. izostankov od pouka (0–93),numerična/ordinalna,napovednik
+G1,Ocena 1. obdobja (0–20) – IZKLJUČENA iz modelov,numerična/ordinalna,izključena
+G2,Ocena 2. obdobja (0–20) – IZKLJUČENA iz modelov,numerična/ordinalna,izključena
+G3,Končna ocena (0–20) – CILJ (regresija),numerična/ordinalna,CILJ (regresija)
+pass,"G3 ≥ 10 (1 = opravil, 0 = ni opravil) – CILJ (klasifikacija)",nominalna,CILJ (klasifikacija)

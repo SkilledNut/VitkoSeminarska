@@ -1,0 +1,53 @@
+{
+ "n_raw": 395,
+ "n_clean": 357,
+ "n_zero": 38,
+ "pass_rate": 0.742296918767507,
+ "n_train": 285,
+ "n_test": 72,
+ "sel_reg": [
+  "failures",
+  "absences",
+  "schoolsup",
+  "sex",
+  "studytime",
+  "Medu",
+  "Mjob",
+  "famsup",
+  "goout",
+  "Fjob",
+  "age",
+  "Walc",
+  "health",
+  "famsize",
+  "paid"
+ ],
+ "sel_cls": [
+  "failures",
+  "absences",
+  "schoolsup",
+  "goout"
+ ],
+ "top_reg": [
+  "SVR (RBF)",
+  "Gradient boosting",
+  "Ridge (linearna)"
+ ],
+ "top_cls": [
+  "Logistična (reg.)",
+  "SVM (RBF)",
+  "k-NN"
+ ],
+ "best_reg": "Ridge (linearna)",
+ "best_cls": "Logistična (reg.)",
+ "thr": {
+  "Logistična (reg.)": 0.8095058101031894,
+  "SVM (RBF)": 0.7568414134059878,
+  "k-NN": 0.76
+ },
+ "ols_r2": 0.3408445075017096,
+ "ols_r2_adj": 0.28821231988777773,
+ "logit_pr2": 0.1724451208897565,
+ "test_n": 72,
+ "obs_defects": 19
+}

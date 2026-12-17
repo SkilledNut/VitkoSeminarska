@@ -1,0 +1,4 @@
+Model,Tip,Parametri,R2,RMSE,MAE,MAPE,AIC / BIC,Komentar,Izbor
+Ridge (linearna),linearni,alpha=10,"0,168 [-0,023; 0,313]","3,020 [2,617; 3,405]","2,504 [2,131; 2,888]","26,809 [21,138; 32,962]",1396.4 / 1476.8,CV RMSE 2.81 → test 3.02,✔ najboljši na testu
+SVR (RBF),jedrni,"C=10, epsilon=1, gamma=0.03","0,147 [-0,102; 0,310]","3,058 [2,619; 3,477]","2,517 [2,114; 2,931]","26,838 [21,172; 33,055]",n/a,CV RMSE 2.77 → test 3.06,
+Gradient boosting,ansambel (boosting),"learning_rate=0.1, max_depth=1, n_estimators=200","0,121 [-0,123; 0,294]","3,104 [2,682; 3,480]","2,571 [2,177; 2,970]","27,435 [21,822; 33,704]",n/a,CV RMSE 2.81 → test 3.10,

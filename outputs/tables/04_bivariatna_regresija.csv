@@ -1,0 +1,31 @@
+spremenljivka,tip,test,rezultat,p,mera učinka,učinek,pot po drevesu,p (Holm),značilno (Holm)
+failures,numeric,Spearmanov korelacijski test,"ρ = −0,30, p < 0,001",8.679901966305864e-09,ρ,-0.2986399415119183,normalna porazdelitev obeh? → NE > → Spearmanov korelacijski test,2.603970589891759e-07,DA
+absences,numeric,Spearmanov korelacijski test,"ρ = −0,24, p < 0,001",3.031825957781474e-06,ρ,-0.244196948637836,normalna porazdelitev obeh? → NE > → Spearmanov korelacijski test,8.792295277566274e-05,DA
+schoolsup,nominal,Mann–Whitney U test,"U = 10712, p < 0,001, r = −0,40",6.506647183619661e-06,rang-biserialna r,-0.39563517915309454,normalna porazdelitev v obeh skupinah? → NE > → Mann–Whitney U test,0.0001821861211413505,DA
+Medu,numeric,Spearmanov korelacijski test,"ρ = 0,19, p < 0,001",0.0002671848597503232,ρ,0.19180287239672214,normalna porazdelitev obeh? → NE > → Spearmanov korelacijski test,0.007213991213258726,DA
+goout,numeric,Spearmanov korelacijski test,"ρ = −0,19, p < 0,001",0.0003464780078691198,ρ,-0.18832152696090101,normalna porazdelitev obeh? → NE > → Spearmanov korelacijski test,0.009008428204597114,DA
+Walc,numeric,Spearmanov korelacijski test,"ρ = −0,19, p < 0,001",0.0003698149327307512,ρ,-0.1874386272036686,normalna porazdelitev obeh? → NE > → Spearmanov korelacijski test,0.00924537331826878,DA
+Fedu,numeric,Spearmanov korelacijski test,"ρ = 0,16, p = 0,002",0.0018767686004084489,ρ,0.1640090317817529,normalna porazdelitev obeh? → NE > → Spearmanov korelacijski test,0.045042446409802775,DA
+Dalc,numeric,Spearmanov korelacijski test,"ρ = −0,15, p = 0,004",0.0037706117495723886,ρ,-0.1529451839169795,normalna porazdelitev obeh? → NE > → Spearmanov korelacijski test,0.08672407024016494,nominalno
+age,numeric,Spearmanov korelacijski test,"ρ = −0,15, p = 0,005",0.0050205587756261445,ρ,-0.14819297947710772,normalna porazdelitev obeh? → NE > → Spearmanov korelacijski test,0.11045229306377519,nominalno
+Mjob,nominal,Kruskal–Wallis H test,"H(4) = 14,41, p = 0,006, ε² = 0,03",0.006105660298209394,ε²,0.02956275210431646,normalna porazdelitev v vseh skupinah? → NE > → Kruskal–Wallis H test,0.12821886626239729,nominalno
+address,nominal,Mann–Whitney U test,"U = 8954, p = 0,016, r = 0,18",0.016284096914111958,rang-biserialna r,0.17705174156787062,normalna porazdelitev v obeh skupinah? → NE > → Mann–Whitney U test,0.3256819382822391,nominalno
+higher,nominal,Mann–Whitney U test,"U = 1510, p = 0,018, r = 0,37",0.018109303089934577,rang-biserialna r,0.370887130362349,normalna porazdelitev v obeh skupinah? → NE > → Mann–Whitney U test,0.344076758708757,nominalno
+studytime,numeric,Spearmanov korelacijski test,"ρ = 0,11, p = 0,038",0.03802000044357169,ρ,0.10985428523674237,normalna porazdelitev obeh? → NE > → Spearmanov korelacijski test,0.6843600079842904,nominalno
+internet,nominal,Mann–Whitney U test,"U = 7193, p = 0,039, r = 0,17",0.03896275277380465,rang-biserialna r,0.17045323492100106,normalna porazdelitev v obeh skupinah? → NE > → Mann–Whitney U test,0.6843600079842904,nominalno
+traveltime,numeric,Spearmanov korelacijski test,"ρ = −0,10, p = 0,052",0.05204878183455093,ρ,-0.10290795492901778,normalna porazdelitev obeh? → NE > → Spearmanov korelacijski test,0.8327805093528149,ne
+Fjob,nominal,Kruskal–Wallis H test,"H(4) = 8,52, p = 0,074, ε² = 0,01",0.07437409034869805,ε²,0.01283234048410961,normalna porazdelitev v vseh skupinah? → NE > → Kruskal–Wallis H test,1.0,ne
+sex,nominal,Mann–Whitney U test,"U = 14190, p = 0,076, r = 0,11",0.07618076581007137,rang-biserialna r,0.10807668133249526,normalna porazdelitev v obeh skupinah? → NE > → Mann–Whitney U test,1.0,ne
+school,nominal,Mann–Whitney U test,"U = 7628, p = 0,105, r = −0,15",0.10526920152743775,rang-biserialna r,-0.15313681027966752,normalna porazdelitev v obeh skupinah? → NE > → Mann–Whitney U test,1.0,ne
+famsup,nominal,Mann–Whitney U test,"U = 16270, p = 0,220, r = −0,08",0.22029395372492766,rang-biserialna r,-0.07666600489709485,normalna porazdelitev v obeh skupinah? → NE > → Mann–Whitney U test,1.0,ne
+guardian,nominal,Kruskal–Wallis H test,"H(2) = 2,62, p = 0,270, ε² = 0,00",0.27019015204585684,ε²,0.0017436683673828738,normalna porazdelitev v vseh skupinah? → NE > → Kruskal–Wallis H test,1.0,ne
+health,numeric,Spearmanov korelacijski test,"ρ = −0,06, p = 0,292",0.29181189348550396,ρ,-0.05594430231280831,normalna porazdelitev obeh? → NE > → Spearmanov korelacijski test,1.0,ne
+activities,nominal,Mann–Whitney U test,"U = 15016, p = 0,347, r = 0,06",0.34658039034590227,rang-biserialna r,0.05734463276836155,normalna porazdelitev v obeh skupinah? → NE > → Mann–Whitney U test,1.0,ne
+famrel,numeric,Spearmanov korelacijski test,"ρ = 0,05, p = 0,347",0.34744308665344376,ρ,0.04987076165383046,normalna porazdelitev obeh? → NE > → Spearmanov korelacijski test,1.0,ne
+famsize,nominal,Mann–Whitney U test,"U = 12812, p = 0,526, r = 0,04",0.5264512599427542,rang-biserialna r,0.042130841121495344,normalna porazdelitev v obeh skupinah? → NE > → Mann–Whitney U test,1.0,ne
+romantic,nominal,Mann–Whitney U test,"U = 14213, p = 0,584, r = −0,04",0.5843089126186065,rang-biserialna r,-0.03593294460641405,normalna porazdelitev v obeh skupinah? → NE > → Mann–Whitney U test,1.0,ne
+freetime,numeric,Spearmanov korelacijski test,"ρ = −0,03, p = 0,599",0.5986178144536696,ρ,-0.027952056187007007,normalna porazdelitev obeh? → NE > → Spearmanov korelacijski test,1.0,ne
+paid,nominal,Mann–Whitney U test,"U = 16414, p = 0,608, r = −0,03",0.6082314413735763,rang-biserialna r,-0.031257853732093555,normalna porazdelitev v obeh skupinah? → NE > → Mann–Whitney U test,1.0,ne
+reason,nominal,Kruskal–Wallis H test,"H(3) = 1,57, p = 0,667, ε² = −0,00",0.6672117603181501,ε²,-0.004063419678629786,normalna porazdelitev v vseh skupinah? → NE > → Kruskal–Wallis H test,1.0,ne
+Pstatus,nominal,Mann–Whitney U test,"U = 6422, p = 0,715, r = −0,04",0.7149812811192566,rang-biserialna r,-0.035720045154007396,normalna porazdelitev v obeh skupinah? → NE > → Mann–Whitney U test,1.0,ne
+nursery,nominal,Mann–Whitney U test,"U = 10014, p = 0,858, r = 0,01",0.8580546866786168,rang-biserialna r,0.01369053481729543,normalna porazdelitev v obeh skupinah? → NE > → Mann–Whitney U test,1.0,ne

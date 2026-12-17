@@ -1,0 +1,232 @@
+{
+ "reg": {
+  "features": [
+   "failures",
+   "absences",
+   "schoolsup",
+   "sex",
+   "studytime",
+   "Medu",
+   "Mjob",
+   "famsup",
+   "goout",
+   "Fjob",
+   "age",
+   "Walc",
+   "health",
+   "famsize",
+   "paid"
+  ],
+  "top3": [
+   "SVR (RBF)",
+   "Gradient boosting",
+   "Ridge (linearna)"
+  ],
+  "best": "Ridge (linearna)",
+  "spec": {
+   "failures": {
+    "type": "numeric",
+    "desc": "Št. prejšnjih padcev (0–3)",
+    "min": 0,
+    "max": 3,
+    "default": 0.0,
+    "ordinal": true
+   },
+   "absences": {
+    "type": "numeric",
+    "desc": "Št. izostankov od pouka (0–93)",
+    "min": 0,
+    "max": 75,
+    "default": 4.0,
+    "ordinal": false
+   },
+   "schoolsup": {
+    "type": "nominal",
+    "desc": "Dodatna šolska podpora (yes/no)",
+    "choices": [
+     "no",
+     "yes"
+    ],
+    "default": "no"
+   },
+   "sex": {
+    "type": "nominal",
+    "desc": "Spol (F / M)",
+    "choices": [
+     "F",
+     "M"
+    ],
+    "default": "F"
+   },
+   "studytime": {
+    "type": "numeric",
+    "desc": "Tedenski čas učenja (1 <2 h, 2: 2–5 h, 3: 5–10 h, 4 >10 h, ordinalna)",
+    "min": 1,
+    "max": 4,
+    "default": 2.0,
+    "ordinal": true
+   },
+   "Medu": {
+    "type": "numeric",
+    "desc": "Izobrazba matere (0–4, ordinalna)",
+    "min": 0,
+    "max": 4,
+    "default": 3.0,
+    "ordinal": true
+   },
+   "Mjob": {
+    "type": "nominal",
+    "desc": "Poklic matere",
+    "choices": [
+     "at_home",
+     "health",
+     "other",
+     "services",
+     "teacher"
+    ],
+    "default": "other"
+   },
+   "famsup": {
+    "type": "nominal",
+    "desc": "Podpora družine pri učenju (yes/no)",
+    "choices": [
+     "no",
+     "yes"
+    ],
+    "default": "yes"
+   },
+   "goout": {
+    "type": "numeric",
+    "desc": "Druženje s prijatelji (1–5)",
+    "min": 1,
+    "max": 5,
+    "default": 3.0,
+    "ordinal": true
+   },
+   "Fjob": {
+    "type": "nominal",
+    "desc": "Poklic očeta",
+    "choices": [
+     "at_home",
+     "health",
+     "other",
+     "services",
+     "teacher"
+    ],
+    "default": "other"
+   },
+   "age": {
+    "type": "numeric",
+    "desc": "Starost (15–22)",
+    "min": 15,
+    "max": 22,
+    "default": 17.0,
+    "ordinal": true
+   },
+   "Walc": {
+    "type": "numeric",
+    "desc": "Alkohol ob koncih tedna (1–5)",
+    "min": 1,
+    "max": 5,
+    "default": 2.0,
+    "ordinal": true
+   },
+   "health": {
+    "type": "numeric",
+    "desc": "Zdravstveno stanje (1–5)",
+    "min": 1,
+    "max": 5,
+    "default": 4.0,
+    "ordinal": true
+   },
+   "famsize": {
+    "type": "nominal",
+    "desc": "Velikost družine (LE3 ≤3 / GT3 >3)",
+    "choices": [
+     "GT3",
+     "LE3"
+    ],
+    "default": "GT3"
+   },
+   "paid": {
+    "type": "nominal",
+    "desc": "Plačane inštrukcije iz matematike (yes/no)",
+    "choices": [
+     "no",
+     "yes"
+    ],
+    "default": "no"
+   }
+  }
+ },
+ "cls": {
+  "features": [
+   "failures",
+   "absences",
+   "schoolsup",
+   "goout"
+  ],
+  "top3": [
+   "Logistična (reg.)",
+   "SVM (RBF)",
+   "k-NN"
+  ],
+  "best": "Logistična (reg.)",
+  "thr": {
+   "Logistična (reg.)": 0.8095058101031894,
+   "SVM (RBF)": 0.7568414134059878,
+   "k-NN": 0.76
+  },
+  "spec": {
+   "failures": {
+    "type": "numeric",
+    "desc": "Št. prejšnjih padcev (0–3)",
+    "min": 0,
+    "max": 3,
+    "default": 0.0,
+    "ordinal": true
+   },
+   "absences": {
+    "type": "numeric",
+    "desc": "Št. izostankov od pouka (0–93)",
+    "min": 0,
+    "max": 75,
+    "default": 4.0,
+    "ordinal": false
+   },
+   "schoolsup": {
+    "type": "nominal",
+    "desc": "Dodatna šolska podpora (yes/no)",
+    "choices": [
+     "no",
+     "yes"
+    ],
+    "default": "no"
+   },
+   "goout": {
+    "type": "numeric",
+    "desc": "Druženje s prijatelji (1–5)",
+    "min": 1,
+    "max": 5,
+    "default": 3.0,
+    "ordinal": true
+   }
+  }
+ },
+ "pass_mark": 10,
+ "controllable": {
+  "studytime": "Tedenski čas učenja",
+  "absences": "Št. izostankov",
+  "Dalc": "Alkohol med tednom",
+  "Walc": "Alkohol ob koncih tedna",
+  "goout": "Druženje s prijatelji",
+  "freetime": "Prosti čas",
+  "paid": "Plačane inštrukcije",
+  "schoolsup": "Dodatna šolska podpora",
+  "famsup": "Podpora družine",
+  "activities": "Obšolske dejavnosti",
+  "internet": "Internet doma",
+  "romantic": "Partnerski odnos"
+ },
+ "seed": 42
+}
